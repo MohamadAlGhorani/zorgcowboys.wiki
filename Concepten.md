@@ -24,3 +24,7 @@ antwoord op de volgende pagina.
 
 
 ## concept 3
+Door middel van een korte quiz word de gebruiker voorverwarmd met de data. We kunnen met deze tinder layout 2 kanten op. Of we geven echte voorbeelden zoals te zien zijn in de schetsen. Of we geven ze voorbeelden over de data, en laten de gebruiker beoordelen aan de hand van echte data en cijfers.
+![Concept3 schetsen](https://i.ibb.co/HgmgxVP/2019-12-12-152350.jpg)
+
+Nadat dit uitgevoerd is kan er de gebruiker zijn resultaten vergelijken met de andere gebruikers. En zo kan hij doorgestuurd worden naar een klassiek dashboard waar de gebruiker kan zoeken op zorginstellingen of plaatsen en dan de data bekijken van deze bedrijven en instellingen.
