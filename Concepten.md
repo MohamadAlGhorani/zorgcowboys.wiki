@@ -11,12 +11,14 @@ Door middel van een toegankelijke quiz wordt er op speelse wijze over het onderw
 De lezer krijgt in het begin 10 vragen over het onderwerp ‘Zorgcowboys’ met steeds 4 mogelijke antwoorden. Na invullen van het antwoord krijg je het goede
 antwoord op de volgende pagina.
 
-###Na de 10 vragen ontvang je je overall score en ga je door naar het dashboard waar alle data te vinden is.
+### Na de 10 vragen ontvang je je overall score en ga je door naar het dashboard waar alle data te vinden is.
 
 * 1 Je selecteert het goede antwoord door er op te ‘tappen’.
 * 2 Je gaat verder door op ‘Go’ of ‘Verder’ te ‘tappen’.
 * 3 Dashboard. Piechart met informatie over alle instellingen. (Filteren mogelijk)
 * 4 Dashboard. Barchart met informatie over specifieke soorten instellingen.
+
+![WhatsApp Image 2019-12-12 at 14 14 49](https://user-images.githubusercontent.com/45425087/70715133-f1541a80-1ce9-11ea-95b2-6adf28462336.jpeg)
 
 
 
