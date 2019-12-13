@@ -6,7 +6,7 @@ Aan de hand van een spel tegen de directeur van een verdachte bedrijf laten we z
 ![Unknown](https://user-images.githubusercontent.com/45425087/70714562-abe31d80-1ce8-11ea-817f-a6f4649cf5f4.jpeg)
 
 ## Concept 2
-### Quiz Omvang van het probleem
+### Quiz omvang van het probleem
 Dit concept is gericht om de lezer betrokken te laten voelen met het onderwerp ‘Zorgcowboys’ en kennis te geven van de bestaande cijfers die reeds bekend zijn.
 Door middel van een toegankelijke quiz wordt er op speelse wijze over het onderwerp verteld.
 De lezer krijgt in het begin 10 vragen over het onderwerp ‘Zorgcowboys’ met steeds 4 mogelijke antwoorden. Na invullen van het antwoord krijg je het goede
