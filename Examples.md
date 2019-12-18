@@ -4,3 +4,9 @@
 * Bubble Plot: [https://www.d3-graph-gallery.com/bubble.html](https://www.d3-graph-gallery.com/bubble.html)
 * Country Bubblechart: [https://github.com/UsabilityEtc/d3-country-bubble-chart](https://github.com/UsabilityEtc/d3-country-bubble-chart)
 * React Bubble Chart: [https://github.com/weknowinc/react-bubble-chart-d3](https://github.com/weknowinc/react-bubble-chart-d3)
+
+
+## Visuele voorbeelden
+Van: [Awwwards storytelling](https://www.awwwards.com/awwwards/collections/storytelling/)   
+* [GoldRush refugees](https://highline.huffingtonpost.com/articles/en/the-21st-century-gold-rush-refugees/#/niger)
+* [W Wired](https://w-wired.com/ww/pc/)
