@@ -1,8 +1,8 @@
 ## Concept 1
 
-Naam: Fraude ontdekking machine
-Doelgroep: Lezers
-Doel van het concept: Zorgbedrijven controleren.
+* Naam: Fraude ontdekking machine
+* Doelgroep: Lezers
+* Doel van het concept: Zorgbedrijven controleren.
 
 ### schetsen 
 <img width="418" alt="Screenshot 2019-12-20 at 11 50 48" src="https://user-images.githubusercontent.com/45425087/71250211-60032a80-231f-11ea-8c04-b09351d0f96d.png">
@@ -14,9 +14,9 @@ Doel van het concept: Zorgbedrijven controleren.
 
 ## Concept 2
 
-Naam:
-Doelgroep: Pointer
-Doel van het concept:
+* Naam: bubblelishes 
+* Doelgroep: Pointer
+* Doel van het concept: Overzicht krijgen van de data van de zorginstellingen op een exploratieve manier
 
 ### Schetsen
 
