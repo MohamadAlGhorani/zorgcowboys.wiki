@@ -18,13 +18,21 @@
 
 # Visuele voorbeelden
 ## Van: [Awwwards storytelling](https://www.awwwards.com/awwwards/collections/storytelling/)   
+### Goldrush Regugees Story
+![Screenshot](https://assets.awwwards.com/awards/sites_of_the_day/2017/01/huffingtonpost-website.jpg)
 * [GoldRush refugees](https://highline.huffingtonpost.com/articles/en/the-21st-century-gold-rush-refugees/#/niger)
+### Wired playfull storytelling
+![screenshot](https://user-images.githubusercontent.com/28528785/71248166-870b2d80-231a-11ea-9d2c-709406f3fa59.png)
 * [W Wired](https://w-wired.com/ww/pc/)
 ## Van: [Awwwards Games](https://www.awwwards.com/awwwards/collections/games/)
+### Google marbles
+![screenshot](https://assets.awwwards.com/awards/sites_of_the_day/2019/10/wonderfulweekends-website.jpg)
 * [Google Marbles](https://wonderfulweekends.withgoogle.com/play)
+### Air france Questions in the sky
+![screenshot](https://assets.awwwards.com/awards/sites_of_the_day/2019/03/questions-in-the-sky-1.jpg)
 * [Questions in the sky](https://questionsinthesky.airfrance.com/)
 ## Van: [Awwwards Storytelling](https://www.awwwards.com/xaviercusso/collections/story-telling-websites/)
 * []()
 * []()
-### Van youtube
+## Van: [youtube](https://youtube.com)
 * [Where's My Water?](https://www.youtube.com/watch?v=___ynsUztE0)
