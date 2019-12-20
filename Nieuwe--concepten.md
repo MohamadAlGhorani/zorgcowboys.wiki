@@ -25,3 +25,4 @@
 
 <img width="433" alt="Screenshot 2019-12-20 at 11 51 36" src="https://user-images.githubusercontent.com/45425087/71250280-93de5000-231f-11ea-99cc-2a139f049c8d.png">
 
+Voorbeelden en inspiratie zijn te vinden in de volgende pagina [klik hier](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Examples)
