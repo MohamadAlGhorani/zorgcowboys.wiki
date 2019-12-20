@@ -38,4 +38,3 @@
 * [Where's My Water?](https://www.youtube.com/watch?v=___ynsUztE0)
 
 ![cv-ketels-problemen](https://user-images.githubusercontent.com/45425087/71248470-35af6e00-231b-11ea-80d9-affbd29b5162.jpg)
-![cv-ketels-problemen](https://user-images.githubusercontent.com/45425087/71248476-38aa5e80-231b-11ea-8886-cc68745104ae.jpg)
