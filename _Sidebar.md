@@ -1,0 +1,6 @@
+## Index
+* [Wiki Home](https://github.com/MohamadAlGhorani/zorgcowboys/wiki)
+* [Oude concepten](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Concepten)
+* [Concepten week 2](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Nieuwe--concepten)
+* [Data Exploratie](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Data-exploreren)
+* [Examples & inspiratie](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Examples)
