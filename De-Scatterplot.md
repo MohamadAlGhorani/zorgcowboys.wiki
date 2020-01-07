@@ -14,7 +14,7 @@ Voor concept 2:
 * Binair - boven deze waarde wordt het een andere vorm, zo kun je misschien verschillende waarden aanduiden?
 * Het is ook interessant om de factor tijd toevoegen.
 
-Na de verkregen feedback op 20-12-2019, zijn wij verder gaan itereren op de **Technische data vis**, en hebben we besloten om een Scatterplot te maken, meer over dit concept kun je lezen op de [Scatterplot](hee)
+Na de verkregen feedback op 20-12-2019, zijn wij verder gaan itereren op de **Technische data vis**, en hebben we besloten om een Scatterplot te maken, meer over dit concept kun je lezen op de [Scatterplot](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/De-Scatterplot)
 
 http://plnkr.co/edit/MkZcXJPS7hrcWh3M0MZ1?p=preview  
 https://bl.ocks.org/floofydugong/9c94ab01d8c3ed8ea3821d4a7e119b07
