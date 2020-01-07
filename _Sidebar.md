@@ -1,6 +1,6 @@
 ## Index
 * [Wiki Home](https://github.com/MohamadAlGhorani/zorgcowboys/wiki)
-* [De Scatterplot](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/De-scatterplot)
+* [De Scatterplot](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/De-Scatterplot)
 
 ### Legacy
 * [Oude concepten](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Concepten)
