@@ -177,7 +177,7 @@ Daarna worden de points aangemaakt als cirkels die krijgen de data mee en elke c
     .attr("r", "5");
 ```
 De onderste code zijn genomen van de volgende [voorbeeld](https://bl.ocks.org/aleereza/d2be3d62a09360a770b79f4e5527eea8)
-Deze code zorgt dat er gezoemd kan worden in de schatterplot en de assen meeupdaten tijdens het zoemen. Daarnaast wordt de positie van de cirkels meeverandert tijdens het zoemen.
+Deze code zorgt dat er gezoomd kan worden in de schatterplot en de assen meeupdaten tijdens het zoomen. Daarnaast wordt de positie van de cirkels meeverandert tijdens het zoomen.
 
 ```js
   // Pan and zoom
