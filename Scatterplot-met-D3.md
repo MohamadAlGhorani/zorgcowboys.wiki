@@ -1,4 +1,4 @@
-Eerst hebben we de functie [```genOptionsForDropdownMenu ```]() geïmporteerd zodat we de ```value``` van de dropdown menu kunnen gebruiken voor de waarde van de assen
+Eerst hebben we de functie [```genOptionsForDropdownMenu ```](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Dynamisch-menu-vanuit-de-data-gegenereerd) geïmporteerd zodat we de ```value``` van de dropdown menu kunnen gebruiken voor de waarde van de assen
 ``` js
 import {
   genOptionsForDropdownMenu
