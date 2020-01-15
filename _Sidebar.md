@@ -8,5 +8,9 @@
 * [Data Exploratie](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Data-exploreren)
 * [Examples & inspiratie](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Examples)
 
+### Technisch
+* [Scatterplot met D3](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Scatterplot-met-D3)
+* [Update scatterplot](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Update-scatterplot)
+
 ### Logboek
 * [Logboek](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Logboek)
