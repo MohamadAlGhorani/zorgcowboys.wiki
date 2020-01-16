@@ -12,6 +12,7 @@
 * [Dynamisch menu vanuit de data gegenereerd](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Dynamisch-menu-vanuit-de-data-gegenereerd)
 * [Scatterplot met D3](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Scatterplot-met-D3)
 * [Update scatterplot](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Update-scatterplot)
+* [Data structure](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Data-structure)
 
 
 ### Logboek
