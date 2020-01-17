@@ -1,6 +1,7 @@
 ## Index
 * [Wiki Home](https://github.com/MohamadAlGhorani/zorgcowboys/wiki)
 * [De Scatterplot](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/De-Scatterplot)
+* [Design Rationale](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Design-rationale)
 
 ### Legacy
 * [Oude concepten](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Concepten)
