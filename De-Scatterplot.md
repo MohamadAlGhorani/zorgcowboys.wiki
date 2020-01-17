@@ -1,4 +1,4 @@
-## 20 December feedback
+# 20 December feedback
 We hadden aan de hand van de feedback van pointer 2 concepten uitgewerkt, 1 concept ging over story telling en een ander concept ging over een technische visualisatie van de dataset. Onze eigen voorkeur ging zelf eerst uit naar de storytelling variant, maar vonden de technische dataset visualisatie ook interessant.
   
 **Nadat we onze 2 concepten lieten zien tijdens het feedback gesprek op vrijdag 20 december kregen wij als terug koppeling de volgende feedback:**  
@@ -45,3 +45,18 @@ Op vrijdag 10 januari hebben we ons nieuwe design gepresenteerd en het technisch
 Dit gaan we allemaal verwerken, en klaarmaken voor de laatste feedback bij pointer. Dit is op dinsdag 14 januari.
 
 # 14 Januari feedback
+De laatste keer pointer feedback, De laatste keer naar het M mediagebouw. We hadden een presentatie voorbereid met alle aanpassignen en ook de eerste keer dat poiner het technische prototype kan zien. Hier kregen we zoals verwacht wel een aantal feedback punten op.
+
+### Technisch:
+* Helpen met opslaan / opslaan, zodat het een complete tool word.
+* Testen, zodat de errors er uitgehaald worden
+* Knop voor buitenbeentjes of Safe Zone
+
+### Design:
+* Hover te uitgebreid?
+* Kleuren, achtergrond misschien niet helemaal duidelijk?
+* Inspiratie zoeken voor design.
+
+Hier gaan we weer aan werken voor het volgende feedback gesprek.
+
+# 17 Januari feedback
