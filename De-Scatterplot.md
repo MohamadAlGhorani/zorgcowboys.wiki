@@ -18,3 +18,30 @@ Na de verkregen feedback op 20-12-2019, zijn wij verder gaan itereren op de **Te
 
 http://plnkr.co/edit/MkZcXJPS7hrcWh3M0MZ1?p=preview  
 https://bl.ocks.org/floofydugong/9c94ab01d8c3ed8ea3821d4a7e119b07
+
+# 7 Januari Feedback
+Na de precentatie bij Pointer waar we het nieuwe concept lieten zien kregen we een entausiaste reactie met wel veel feedback. De feedback die we kregen was:
+* Leuk concept, benieuwd hoe alles er uit gaat zien als daadwerkelijk alle data er in zit. (Grootte, kleuren, etc)
+* Let op de labeling
+* Kijk nog even beter naar het totale design
+* Hoe ga je met de assen te werk? Hoe speel je slim in op de grootte van de data, welke variabelen bij de assen?
+* Stel van te voren al de 10%, 40% en 125.000 in. Redactie weet dat al wel en zo is de data meer relevant en meteen pakkend.
+* Goed kijken naar design wat er gebeurt als je waar klikt. Wat gebeurt er met een tooltip?
+
+We gaan in de komende weken werken aan deze punten. Vrijdag hebben we weer een presentatie waar we het nieuwe design laten zien, Zo gaat bram spelen met de encoding. En gaan Wiebe en Mohamad veel progressie maken met het technische prototype.
+
+# 10 Januari feedback
+Op vrijdag 10 januari hebben we ons nieuwe design gepresenteerd en het technische prototype laten zien. Qua feedback was het voor het technische prototype veelal positieve feedback, en op het design wel meer kritisch.
+
+* Kleuren hoeven niet overal toegepast, de styleguide niet te kritisch vologen dus.
+* De rondjes zou ik gewoon dicht houden, doordat de rondjes nu ringen zijn kunnen ze onduidelijk overkomen als ze op elkaar liggen.
+* De legenda’s werken niet lekker, alles is nu bold, het kan ook een witkader zijn.
+* De info over de klant kan Langer, Let dus nog even op de tooltip
+* De tooltip kan ook op hover, en dan is de visualisatie groter op het scherm.
+* De jaar slider kan ook onder de vizualisatie, misschien is dit duidelijker?
+* En er moet veel aan data encoding gedaan worden, waar Bram op moet focussen.
+* We presenteren wat we nu hebben, en vertelt daarna over wat nog toffe verdere uitwerkingen zouden zijn als er meer tijd uit zou komen.
+
+Dit gaan we allemaal verwerken, en klaarmaken voor de laatste feedback bij pointer. Dit is op dinsdag 14 januari.
+
+# 14 Januari feedback
