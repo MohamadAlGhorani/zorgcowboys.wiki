@@ -14,7 +14,7 @@ slider.addEventListener('change', function () {
       var slider = document.querySelector('.slider');
       var sliderValue = slider.value;
 ```
-Hieronder updaten we de x en y scale aan de hand van de nieuwe waarde van x en y. Daarna worden de assen geüpdated. 
+Hieronder updaten we de x en y scale aan de hand van de nieuwe waarde van x en y.
 ```js
 
     var xScale = d3
@@ -48,7 +48,7 @@ Hieronder updaten we de x en y scale aan de hand van de nieuwe waarde van x en y
 
 ```
 Vervolgens geven we de nieuwe data mee aan de cirkels.
-Door``` .data() .enter() .append() , merge() .exit() .remove()``` is het mogelijk om de points te updaten elke keer iets verandert in dat menu.
+Door``` .data() .enter() .append() , merge() .exit() .remove()``` is het mogelijk om de points te updaten elke keer iets verandert in dat slider.
 ```js
 
    var points =
@@ -167,8 +167,7 @@ Door``` .data() .enter() .append() , merge() .exit() .remove()``` is het mogelij
       points.exit().remove();
 ```
 Hieronder zie de update functie voor de inzoomen en uitzoomen.
-Deze moet mee geüpdated worden zodat je kan inzoomen of uitzoomen na een verandering in de mneu's.
-Deze code geldt hetzelfde op de ```yMneu```
+Deze moet mee geüpdated worden zodat je kan inzoomen of uitzoomen na een verandering in de slider.
 ```js
 var zoom = d3.zoom()
         .scaleExtent([.5, 100])
