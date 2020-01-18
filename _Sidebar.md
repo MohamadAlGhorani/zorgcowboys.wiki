@@ -17,7 +17,3 @@
 * [Year slider](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/year-slider)
 * [update scatterplot door year slider](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/update-scatterplot-door-year-slider)
 * [lijst aanmaken van zorgbedrijven die de gebruiker heeft uitgekozen](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/lijst-aanmaken-van-zorgbedrijven-die-de-gebruiker-heeft-uitgekozen)
-
-
-### Logboek
-* [Logboek](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Logboek)
