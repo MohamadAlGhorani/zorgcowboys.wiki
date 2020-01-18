@@ -15,7 +15,7 @@
 * [Update scatterplot](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Update-scatterplot)
 * [Data structure](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Data-structure)
 * [Year slider](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/year-slider)
-* [Year slider](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/year-slider)
+* [update scatterplot door year slider](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/update-scatterplot-door-year-slider)
 
 
 ### Logboek
