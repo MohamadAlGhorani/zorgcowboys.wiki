@@ -60,3 +60,24 @@ De laatste keer pointer feedback, De laatste keer naar het M mediagebouw. We had
 Hier gaan we weer aan werken voor het volgende feedback gesprek.
 
 # 17 Januari feedback
+Het laatste feedback gesprek van de coaches, een van de beste feedback gesprekken die we gehad hebben tijdens dit project, helaas was het minder dan een week voor de oplevering dus kunnen we niet alle feedback realiseren. Maar de verkregen feedback was zeker bruikbaar als her project langer duurde.
+
+* Probeer de getallen te veranderen naar duizend getallen.
+* De jaar slider zouden ze misschien onder de chart zetten.
+* Zoom op de Assen bekijken als tweak, helaas niet haalbaar meer.
+* Encoding mist nog, legenda daardoor niet compleet.
+* Filteren aan de hand van zorgsoorten.
+* Uitschieters er uit halen? Infinite% 2016 er uit halen.
+* Fte in de dropdown zetten bij de jaren.
+* Tooltip styling met legenda kleur.
+* Comment bij opgeslagen lijst.
+* Bolletje bij de tooltip bij elke categorie
+* Tickformat waarden in de tooltip en misschien voor de assen.
+* Afronden van waarden in de tooltip.
+* Markeren van een cirkeltje, op hover of om op te slaan
+* Cijfers highlighten van vreemde waarden.
+
+Er zijn een aantal dingen die we er nog in gaan verwerken. Zo gaan wij de vreemde cijfers markeren, tooltip aanpassen en het opslaan van verdachte bedrijven. en nog een reset knop van het zoom level. Ook hebben we de webpagina beschermd voor als je per ongeluk refreshed.
+
+# The end
+We moeten nu donderdag nog presenteren en dan ronden we het project hopelijk met een goed cijfer af.
