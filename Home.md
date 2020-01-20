@@ -24,7 +24,7 @@ Hieronder zie je de voorbeelden die we als inspiratie hebben gebruikt.
 
 ### Technisch
 Alle techniek gedeelten zijn door Mohamad en Wiebe gedaan en hieronder zie je de belangrijke functies uitgelegd.
-Er zijn een paar check functie die geschreven zijn in de code maar hier niet uitgelegd.
+Er zijn een paar check functies die geschreven zijn in de code maar hier niet uitgelegd.
 * [Dynamisch menu vanuit de data gegenereerd](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Dynamisch-menu-vanuit-de-data-gegenereerd)
 * [Scatterplot met D3](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Scatterplot-met-D3)
 * [Update scatterplot](https://github.com/MohamadAlGhorani/zorgcowboys/wiki/Update-scatterplot)
