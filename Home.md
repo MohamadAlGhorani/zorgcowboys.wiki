@@ -1,5 +1,8 @@
 Dit is de wiki van de project buitenbeentjes.
 
+<img width="1280" alt="Screenshot 2020-01-20 at 15 31 30" src="https://user-images.githubusercontent.com/45425087/72734436-f4b8ac80-3b99-11ea-93af-be9eda940bf3.png">
+
+
 In deze wiki kun je lezen over alles wat we gedaan hebben tijdens deze project qua design en code met een uitleg daarbij.
 
 ## Index
